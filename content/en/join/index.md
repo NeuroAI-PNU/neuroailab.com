@@ -25,13 +25,13 @@ sections:
         ### Requirements for international applicants
 
         - **Program:** In 2027 and 2028, we accept international students only for the integrated M.S./Ph.D. program. The earliest possible start is September 2027.
-        - **Korean language:** Lab meetings and graduate courses are held in Korean. You must already have TOPIK Level 4 or higher when you contact us. An English test score cannot replace this requirement.
+        - **Korean language:** Lab meetings and graduate courses are held in Korean. You must already have TOPIK Level 4 or higher when you contact us. An English test score cannot replace this requirement. If you completed your undergraduate degree at a university in Korea, you may contact us without TOPIK Level 4. Please describe your Korean ability in your email.
 
         Please attach the following documents to your first email:
 
         1. A short CV
         2. Your undergraduate transcript
-        3. A valid TOPIK score report (Level 4 or higher)
+        3. A valid TOPIK score report (Level 4 or higher). If you completed your undergraduate degree in Korea, attach any score report you have
         4. The research topic that interests you and why (one page or less)
 
         We do not reply to inquiries that do not meet these requirements or that are missing any of these documents. We will contact you individually about a meeting after we review your documents.
