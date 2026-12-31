@@ -36,7 +36,7 @@ ko:
         url: contact
         weight: 60
       - name: 랩 위키
-        url: https://github.com/NeuroAI-PNU/lab_wiki
+        url: wiki
         weight: 70
 
 en:
@@ -68,5 +68,5 @@ en:
         url: contact
         weight: 60
       - name: Lab Wiki
-        url: https://github.com/NeuroAI-PNU/lab_wiki
+        url: wiki
         weight: 70

@@ -1,0 +1,6 @@
+{{/* 랩 위키 안내 페이지의 버튼 두 개. VPN 자동 감지는 하지 않는다: 위키 인증서가 연구실 자체 발급이라
+     브라우저가 다른 사이트에서 보내는 확인 요청을 막는다(ERR_CERT_AUTHORITY_INVALID, 2026-12-31 확인). */}}
+<p>
+  <a class="btn btn-primary mr-2 mb-2" href="https://wiki.neuroailab.com/">{{ .Get "vpn" }}</a>
+  <a class="btn btn-outline-primary mb-2" href="https://github.com/NeuroAI-PNU/lab_wiki">{{ .Get "github" }}</a>
+</p>
